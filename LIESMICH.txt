@@ -1,0 +1,20 @@
+SYLVIE'S KÜCHE: ENTWURF
+
+Demo zeigen (GitHub Pages)
+Alle Dateien flach in den Hauptordner eines Repositories laden, Pages aktivieren (main, /root).
+Startseite: index.html     Speiseplan bearbeiten: pflege.html
+Auf GitHub Pages speichert pflege.html nur auf dem Gerät, auf dem man es bedient. Gut für die Vorführung.
+
+Vor der Veröffentlichung
+1. In allen HTML-Dateien die Zeile <meta name="robots" content="noindex,nofollow"> löschen (pflege.html behält sie).
+2. In allen HTML-Dateien den Block <div class="entwurf">...</div> löschen.
+3. Fotos durch eigene ersetzen. Alle Adressen, die mit https://images.unsplash.com beginnen, sind Platzhalter.
+   Den Teller auf der Startseite steuert window.TELLERBILD am Ende jeder Seite: quadratisches Foto, senkrecht von oben, Teller füllt das Bild.
+4. Speiseplan mit echten Gerichten und Preisen füllen.
+5. Impressum und Datenschutz: alle gelben Stellen ausfüllen und prüfen lassen.
+6. Texte von Sylvia Romer freigeben lassen, vor allem "Über uns", Ablauf beim Catering und Barzahlung.
+
+Speiseplan für alle Besucher (Cloudflare Pages)
+1. KV-Namespace anlegen und im Pages-Projekt als SPEISEPLAN binden.
+2. Geheime Variable PFLEGE_PASSWORT setzen.
+3. Neu hochladen. Danach fragt pflege.html beim Speichern nach dem Passwort und die Änderung ist sofort online.
